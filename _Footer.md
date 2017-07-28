@@ -1,2 +1,2 @@
 Soli Deo gloria  
-欢迎联系交流 lzl1989@msn.com
+本人邮箱: lzl1989@msn.com ,欢迎交流讨论
