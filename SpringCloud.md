@@ -1,6 +1,7 @@
 ```
 读书笔记：  
-《Spring Cloud微服务实战》
+《Spring Cloud微服务实战》 (Spring Cloud Brixton SR5)
+《Spring Cloud与Docker微服务架构实战》(基于Spring Cloud Camden SR4 Docker 1.13.0)
 ```
 
 * [微服务构建：Spring Boot](#)
