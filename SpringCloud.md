@@ -14,3 +14,19 @@
 * [消息总线：Spring Cloud Bus](#)
 * [消息驱动的微服务：Spring Cloud Stream](#)
 * [分布式服务跟踪：Spring Cloud Sleuth](#)
+
+---
+## 服务治理(Erueka, Kubernetes, consul, zookeeper)
+服务的注册与发现  
+
+
+## 客户端负载均衡(Ribbon)
+  
+
+## 声明式服务调用(Feign)
+  
+
+## 服务容错保护(Hystrix)
+  
+
+## API网关服务(Zuul, Nginx Plus, Kong)
