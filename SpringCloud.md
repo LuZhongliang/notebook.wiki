@@ -16,6 +16,12 @@
 * [分布式服务跟踪：Spring Cloud Sleuth](#)
 
 ---
+## SpringBoot
+
+### SpringBoot 引用本地jar包
+
+[Spring Boot引用本地jar包](http://blog.csdn.net/mayp1/article/details/53996402)
+
 ## 服务治理(Erueka, Kubernetes, consul, zookeeper)
 服务的注册与发现  
 
@@ -30,3 +36,5 @@
   
 
 ## API网关服务(Zuul, Nginx Plus, Kong)
+
+
