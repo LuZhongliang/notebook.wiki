@@ -20,10 +20,13 @@
 
 ### SpringBoot 引用本地jar包
 
-[Spring Boot引用本地jar包](http://blog.csdn.net/mayp1/article/details/53996402)
+* [Spring Boot引用本地jar包](http://blog.csdn.net/mayp1/article/details/53996402)
+* [Spring 定时任务之 @Scheduled cron表达式](http://rainbowdesert.iteye.com/blog/2107220)
+
+
 
 ## 服务治理(Erueka, Kubernetes, consul, zookeeper)
-服务的注册与发现  
+* 服务的注册与发现  
 
 
 ## 客户端负载均衡(Ribbon)
