@@ -9,3 +9,12 @@ $_GET只能获取到参数a
 由于url中有&，其他参数获取不到，在linux系统中& 会使进程系统后台运行
 必须对&进行下转义才能$_GET获取到所有参数
 curl http://mywebsite.com/index.php?a=1\&b=2\&c=3
+
+## kill 指定进程
+``ps -ef | grep tomcat | awk '{print $2}' | xargs kill -9``
+
+
+
+
+
+
