@@ -8,6 +8,6 @@
 ## git 分支策略
 * [Git分支管理策略(master,develop, feature, release, hotfix)](http://www.oschina.net/question/565065_87272)
 
-## 同时提交github和oschina
+## 同时提交github和oschina merge conflict
 
 * [github和gitoschina如何同步提交](git@git.oschina.net:didispace/SpringCloud-Learning.git)
