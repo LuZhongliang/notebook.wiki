@@ -12,7 +12,19 @@ Welcome to the notebook wiki!
             * mybatis 代码生成
         * Mac OS
             * [Homebrew(brew)](https://brew.sh)
+        * python            
+            * scrapy        
+        * docker
+        * code review
+        * 正则表达式
     * 九月    
+        * [代码之丑](http://www.infoq.com/cn/presentations/zy-ugly-code)
+        * [基于静态依赖的测试](http://www.infoq.com/cn/presentations/william-static-test)
+        * [三步实践测试驱动开发（上）](http://www.infoq.com/cn/presentations/zj-tdd-1)
+        * [三步实践测试驱动开发（下）](http://www.infoq.com/cn/presentations/zj-tdd-2)
+        * [Java 9 新特性介绍及 Jigsaw 一览](http://www.infoq.com/cn/presentations/introduction-of-java9-new-features-jigsaw)
+        
+        
 
 
 * 工欲善其事，必先利其器
